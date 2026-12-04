@@ -141,7 +141,7 @@ python3 smile_check.py
 
 为了方便后续复习和使用，我将检测程序整理为 `smile_check.py`，并随文章提供。
 
-[查看或下载 smile_check.py]({{ '/assets/smile_check.py' | relative_url }})
+[查看或下载 smile_check.py]([{{ '/assets/smile_check.py' | relative_url }}](https://github.com/Cool-Number-7/Cool-Number-7.github.io/blob/main/assets/smile_check.py))
 
 阅读源码时，可以重点关注两个部分：一是如何通过 Socket 与 FTP 服务通信，二是如何利用触发前后的端口状态进行判断。
 
